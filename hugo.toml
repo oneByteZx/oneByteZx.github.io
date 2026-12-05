@@ -1,7 +1,7 @@
 baseURL = "https://onebytezx.github.io/"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh"
-title = "我的个人博客"
+title = "oneByteZx"
 theme = "PaperMod"
 hasCJKLanguage = true
 
@@ -10,7 +10,7 @@ hasCJKLanguage = true
 
 [params]
   env = "production"
-  description = "记录思考、技术与生活"
+  description = "思考、技术与极简生活的数字花园"
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
@@ -19,8 +19,16 @@ hasCJKLanguage = true
   defaultTheme = "auto"
 
   [params.homeInfoParams]
-    Title = "你好，欢迎来到我的博客 👋"
-    Content = "这里记录我的笔记、思考与分享。随时在 GitHub 仓库的 content/posts/ 目录下新建 Markdown 文件即可发布文章。"
+    Title = "少即是多，持续思考与记录。"
+    Content = "你好，我是 **oneByteZx**。这里是我的数字花园，记录关于技术、设计与日常观察的文字。你可以从下方的文章开始阅读，或前往 [关于页面](/about/) 了解更多。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/oneByteZx"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
 
 [menu]
   [[menu.main]]
