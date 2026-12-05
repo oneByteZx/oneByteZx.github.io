@@ -1,0 +1,40 @@
+baseURL = "https://onebytezx.github.io/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+title = "我的个人博客"
+theme = "PaperMod"
+hasCJKLanguage = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  description = "记录思考、技术与生活"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  defaultTheme = "auto"
+
+  [params.homeInfoParams]
+    Title = "你好，欢迎来到我的博客 👋"
+    Content = "这里记录我的笔记、思考与分享。随时在 GitHub 仓库的 content/posts/ 目录下新建 Markdown 文件即可发布文章。"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 20
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 30
